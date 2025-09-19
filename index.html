@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>temperature converter</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class=" d-flex justify-content-center align-items-center vh-100">
+    
+    <div class="card p-4 shadow rounded-4">
+
+        <h2 class="text-center mb-4 mt-3 fw-bold">Temperature converter</h2>
+
+        <div class="d-flex mb-3 justify-content-between">
+            <label for="cls " class="form-label">Celsius:</label>
+            <input onchange="computeTemp(event)" type="text " id="cls" placeholder="Enter Temperature" class="shadow">
+        </div>
+        <div class="d-flex mb-3 justify-content-between">
+            <label for="fhr " class="form-label">Fehrenhiete:</label>
+            <input onchange="computeTemp(event)" type="text " id="fhr" placeholder="Enter Temperature" class="shadow">
+        </div>
+        <div class="d-flex mb-3 justify-content-between">
+            <label for="klv " class="form-label">Kelvine:</label>
+            <input onchange="computeTemp(event)" type="text " id="klv" placeholder="Enter Temperature" class="shadow">
+        </div>
+       
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
